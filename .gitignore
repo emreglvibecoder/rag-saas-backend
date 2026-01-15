@@ -1,0 +1,24 @@
+# Python sanal ortamı (Bunu asla yüklemeyiz, çok büyük)
+venv/
+env/
+.env
+
+# Derlenmiş dosyalar
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Hassas Veriler ve Loglar (Şifrelerin olduğu dosya!)
+.env
+.DS_Store
+
+# Veri Klasörleri (Kullanıcının verisi github'a gitmez)
+uploads/
+qdrant_data/
+celerybeat-schedule
+celerybeat.pid
+
+# IDE Ayarları
+.vscode/
+.idea/
